@@ -2,7 +2,7 @@
 
 # Aklilu Wassie
 
-### Full-Stack AI Engineer | Addis Ababa, Ethiopia
+### Full-Stack AI Engineer 
 
 I build LLM applications, machine learning systems and the backends and interfaces that put them in front of people.
 
