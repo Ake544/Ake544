@@ -49,6 +49,7 @@ Self-taught engineer who started with C++ in high school and now works across th
 | [**EcoScan**](https://github.com/Ake544/EcoScan) | Image-based waste classification system | TensorFlow, EfficientNet, FastAPI |
 | [**House Price Prediction Web App**](https://github.com/Ake544/Price-Prediction-Website) | A machine learning website that predicts housing prices | Flask, Scikit-learn |
 | [**Food Ordering Chatbot**](https://github.com/Ake544/gursha-food-delivery)| Conversational ordering and order tracking | Dialogflow, FastAPI, MySQL |
+| **GATEK Foreign Employment Agency Website** | A multilingual, SEO-optimized, mobile-first website for a foreign employment agency | Astro, Tailwind CSS v4 |
 
 ## GitHub Activity
 
