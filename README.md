@@ -44,6 +44,7 @@ Self-taught engineer who started with C++ in high school and now works across th
 | Project | Description | Built with |
 | --- | --- | --- |
 | [**Tenachin AI**](https://github.com/Ake544/tena_ai) | Mobile health assistant for tracking glucose, medications and symptoms, with a personalized chatbot | React Native, FastAPI, PostgreSQL, Redis, Llama 3, FAISS |
+| [**Bumpo**](https://github.com/Ake544/Bumpo) | A collaboration platform that connects builders and creators through skill-based matching, project discovery, team formation, and a built-in workspace for managing collaborative projects | Next.js, React Native, FastAPI, PostgreSQL, pgvector, Redis |
 | **ORBITALIS** | Team project for exploring NASA SPHEREx observations. Contributed pixel-flag masking and shift-and-stack search | Python |
 | **AI Digital Media Platform** | Internship work: news aggregation and AI-assisted content workflows | Python, Flask, React, TypeScript |
 | [**EcoScan**](https://github.com/Ake544/EcoScan) | Image-based waste classification system | TensorFlow, EfficientNet, FastAPI |
